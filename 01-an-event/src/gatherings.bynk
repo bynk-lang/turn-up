@@ -31,11 +31,9 @@ A gathering from unchecked values, such as a form or a request.
 Each refined field goes through its `.of`, which returns a `Result`; `?`
 hands back the first rule that fails.
 ---
-fn gathering(
-	title: String,
-	capacity: Int,
-	startsAt: Instant
-) -> Result[Gathering, ValidationError] {
+fn gathering(title: String, capacity: Int, startsAt: Instant)
+	-> Result[Gathering, ValidationError]
+{
 	let t = Title.of(title)?
 	let c = Capacity.of(capacity)?
 	Ok(Gathering { title: t, capacity: c, startsAt: startsAt })
