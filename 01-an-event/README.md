@@ -3,8 +3,8 @@
 The project as it stands at the end of part 1 of *Build it with Bynk*.
 
 - `bynk new turn-up --name turnup` made `bynk.toml`, `.gitignore`,
-  `.gitattributes` and `src/turnup.bynk` (a "hello" HTTP service, left as it
-  is until part 2).
+  `.gitattributes`, `src/turnup.bynk` (a "hello" HTTP service) and
+  `tests/turnup.test.bynk` (its test), both left as they are until part 2.
 - [`src/gatherings.bynk`](src/gatherings.bynk): a commons with the refined
   types `Capacity` (1 to 500) and `Title` (3 to 80 characters), the
   `Gathering` record, `gathering(…)` to build one from unchecked values, and
